@@ -981,6 +981,42 @@ html { overflow-x: hidden; max-width: 100%; }
   .ped-circle-inner { width: 144px; height: 144px; }
   .ped-circle-inner .num { font-size: 2.2rem; }
 }
+
+  /* ---- FUNDACION ---- */
+  .fundacion {
+    background: var(--cream);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: start;
+  }
+  .fundacion-list { list-style: none; margin-top: 8px; }
+  .fundacion-list li {
+    position: relative;
+    padding: 10px 0 10px 28px;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #555;
+    border-bottom: 1px solid rgba(200,150,46,0.15);
+  }
+  .fundacion-list li::before {
+    content: "🕊";
+    position: absolute;
+    left: 0;
+    top: 10px;
+    font-size: 0.9rem;
+  }
+  .fundacion-legal {
+    margin-top: 28px;
+    font-size: 0.82rem;
+    line-height: 1.8;
+    color: var(--terra);
+    letter-spacing: 0.3px;
+  }
+  .footer-legal { margin-top: 6px; font-size: 0.75rem; opacity: 0.8; }
+  @media (max-width: 900px) {
+    .fundacion { grid-template-columns: 1fr; gap: 36px; }
+  }
 </style>
 </head>
 <body>
@@ -999,6 +1035,7 @@ html { overflow-x: hidden; max-width: 100%; }
     <li><a href="#pedagogia">Pedagogías 3000 · 4000 · 5000</a></li>
     <li><a href="#propuesta">Propuesta</a></li>
     <li><a href="#vida">Vida Escolar</a></li>
+    <li><a href="#fundacion">La Fundación</a></li>
     <li><a href="#contacto">Contacto</a></li>
   </ul>
   <button class="nav-hamburger" id="navHamburger" aria-label="Abrir menú" aria-expanded="false">
@@ -1063,6 +1100,13 @@ html { overflow-x: hidden; max-width: 100%; }
       Ubicados en el corazón de Villa Rumipal, en la serrana Córdoba, nuestros estudiantes 
       crecen rodeados de naturaleza, comunidad y un equipo docente comprometido con la evolución 
       consciente de cada persona.
+    </p>
+    <br>
+    <p class="section-body">
+      El Instituto es un proyecto de la
+      <a href="#fundacion" style="color: var(--deep-sky);">Fundación Aprender a Volar -Juan Salvador Gaviota-</a>,
+      entidad civil sin fines de lucro con personería jurídica otorgada por la Inspección de
+      Personas Jurídicas de Córdoba.
     </p>
   </div>
   <div style="text-align: center; position: relative;">
@@ -1284,6 +1328,35 @@ html { overflow-x: hidden; max-width: 100%; }
   </div>
 </section>
 
+<!-- FUNDACION -->
+<section id="fundacion" class="fundacion">
+  <div>
+    <p class="section-eyebrow">La Fundación</p>
+    <h2 class="section-title">Fundación<br><em>Aprender a Volar</em></h2>
+    <p class="section-body">
+      La Fundación Aprender a Volar -Juan Salvador Gaviota- es una entidad sin fines de lucro
+      con sede en Villa Rumipal, Córdoba, constituida en 2023. Nuestro propósito es
+      <strong>educar, formar y capacitar integralmente a las personas</strong>.
+    </p>
+    <p class="fundacion-legal">
+      Personería Jurídica otorgada por la Dirección General de Inspección de Personas Jurídicas
+      de Córdoba · Resolución N.º 137 "C"/24<br>
+      CUIT 33-71850691-9
+    </p>
+  </div>
+  <div>
+    <p class="section-body" style="margin-bottom: 8px;">Para cumplir ese propósito:</p>
+    <ul class="fundacion-list">
+      <li>Promovemos políticas y estrategias de enseñanza accesibles para todas las personas.</li>
+      <li>Impulsamos la investigación para mejorar la calidad educativa.</li>
+      <li>Trabajamos junto a otras entidades educativas en la capacitación de docentes de todos los niveles.</li>
+      <li>Organizamos jornadas, foros, seminarios y cursos de formación abiertos a la comunidad.</li>
+      <li>Promovemos becas para docentes que investigan nuevas modalidades educativas.</li>
+      <li>Llevamos adelante el <strong>Instituto Juan Salvador Gaviota</strong>, nuestro proyecto educativo de nivel inicial, primario y secundario.</li>
+    </ul>
+  </div>
+</section>
+
 <!-- CONTACTO -->
 <section id="contacto" class="contacto">
   <div class="contact-info">
@@ -1404,6 +1477,7 @@ html { overflow-x: hidden; max-width: 100%; }
         <li><a href="#pedagogia">Pedagogías 3000 · 4000 · 5000</a></li>
         <li><a href="#propuesta">Propuesta Educativa</a></li>
         <li><a href="#vida">Vida Escolar</a></li>
+        <li><a href="#fundacion">La Fundación</a></li>
       </ul>
     </div>
     <div class="footer-links">
@@ -1426,7 +1500,10 @@ html { overflow-x: hidden; max-width: 100%; }
     </div>
   </div>
   <div class="footer-bottom">
-    <p>&copy; 2024 Instituto Juan Salvador Gaviota. Todos los derechos reservados.</p>
+    <div>
+      <p>&copy; 2024 Fundación Aprender a Volar -Juan Salvador Gaviota-. El Instituto Juan Salvador Gaviota es un proyecto de la Fundación. Todos los derechos reservados.</p>
+      <p class="footer-legal">Personería Jurídica IPJ Córdoba Res. N.º 137 "C"/24 · CUIT 33-71850691-9</p>
+    </div>
   </div>
 </footer>
 
@@ -1569,6 +1646,18 @@ document.getElementById('mp-toggle').addEventListener('click', function () {
   "@type": ["EducationalOrganization", "LocalBusiness"],
   "name": "Instituto Juan Salvador Gaviota",
   "url": "https://institutojuansalvadorgaviota.org/",
+  "parentOrganization": {
+    "@type": "NGO",
+    "name": "Fundación Aprender a Volar -Juan Salvador Gaviota-",
+    "taxID": "33-71850691-9",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rogelio Gómez 78",
+      "addressLocality": "Villa Rumipal",
+      "addressRegion": "Córdoba",
+      "addressCountry": "AR"
+    }
+  },
   "description": "Comunidad educativa en Villa Rumipal, Córdoba. Pedagogía 3000 para nivel inicial, primario y secundario. Formación integral, consciente y creativa.",
   "address": {
     "@type": "PostalAddress",
